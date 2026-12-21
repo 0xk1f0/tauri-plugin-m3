@@ -30,6 +30,6 @@
     },
     "devDependencies": {
         "tsdown": "0.23",
-        "typescript": "7.0"
+        "typescript": "7.1"
     }
 }
